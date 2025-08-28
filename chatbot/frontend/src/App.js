@@ -32,7 +32,7 @@ import { styled } from '@mui/material/styles';
 
 // Configurar axios con la URL base
 const api = axios.create({
-  baseURL: 'http://localhost:3000',
+  baseURL: 'https://localhost:3000',
   timeout: 10000,
   headers: {
     'Content-Type': 'application/json',
