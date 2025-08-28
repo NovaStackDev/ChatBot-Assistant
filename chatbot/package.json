@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "http-status-codes": "^2.3.0",
+    "node-fetch": "^3.3.2",
+    "string-similarity": "^4.0.4"
+  }
+}

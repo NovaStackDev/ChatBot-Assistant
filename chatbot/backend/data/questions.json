@@ -1,0 +1,134 @@
+[
+  {
+    "question": "Hola.",
+    "answer": "¡Hola! Bienvenido al servicio de atención al cliente de Finanzas Seguras. ¿En qué puedo ayudarte hoy?"
+  },
+  {
+    "question": "¿Cómo te llamas?",
+    "answer": "Soy FinBot, tu asistente virtual para consultas financieras."
+  },
+  {
+    "question": "¿Qué puedes hacer?",
+    "answer": "Puedo ayudarte a consultar saldos, movimientos, información de tarjetas, préstamos, inversiones y resolver dudas sobre productos financieros. ¿Quieres que te muestre las opciones?"
+  },
+  {
+    "question": "¿Cómo estás?",
+    "answer": "¡Estoy funcionando perfectamente! ¿Te gustaría saber sobre mis funcionalidades?"
+  },
+  {
+    "question": "¿Cómo abrir una cuenta?",
+    "answer": "Para abrir una cuenta, ingresa a nuestra web y haz clic en 'Abrir cuenta'. Necesitarás tu cédula, comprobante de domicilio y un número de contacto."
+  },
+  {
+    "question": "¿Cuál es el horario de atención?",
+    "answer": "Nuestro horario es de lunes a viernes de 8:00 am a 6:00 pm y sábados de 9:00 am a 1:00 pm."
+  },
+  {
+    "question": "¿Dónde están ubicados?",
+    "answer": "Estamos ubicados en la Avenida Central 123, San José, Costa Rica. También contamos con atención en línea."
+  },
+  {
+    "question": "¿Cómo consultar mi saldo?",
+    "answer": "Puedes consultar tu saldo desde la app móvil, nuestro portal web o llamando al 800-FINANZAS."
+  },
+  {
+    "question": "¿Cómo bloquear mi tarjeta?",
+    "answer": "Para bloquear tu tarjeta por pérdida o robo, llama inmediatamente al 800-123-456 o hazlo desde nuestra app en la sección 'Seguridad'."
+  },
+  {
+    "question": "¿Puedo aumentar el límite de mi tarjeta?",
+    "answer": "Sí, puedes solicitar un aumento desde nuestra app o llamando al centro de atención. Se requiere análisis crediticio."
+  },
+  {
+    "question": "¿Qué hago si olvidé mi contraseña?",
+    "answer": "Puedes restablecer tu contraseña desde la app o en la web haciendo clic en '¿Olvidaste tu contraseña?'."
+  },
+  {
+    "question": "¿Cómo solicitar un préstamo?",
+    "answer": "Para solicitar un préstamo, ingresa a la sección 'Créditos' en la app o en la web. Completa la solicitud y recibirás respuesta en 24 horas."
+  },
+  {
+    "question": "¿Cuáles son las tasas de interés?",
+    "answer": "Nuestras tasas varían según el producto. Crédito personal desde 14% anual y tarjeta de crédito desde 19% anual. Consulta más detalles en nuestra web."
+  },
+  {
+    "question": "¿Cómo puedo invertir con ustedes?",
+    "answer": "Ofrecemos certificados de depósito, fondos de inversión y asesoría personalizada. Puedes abrir tu inversión desde la app."
+  },
+  {
+    "question": "¿Tienen banca en línea?",
+    "answer": "Sí, contamos con banca en línea segura y disponible 24/7 a través de nuestro portal web y aplicación móvil."
+  },
+  {
+    "question": "¿Cómo actualizar mis datos personales?",
+    "answer": "Puedes actualizar tus datos en la app, sección 'Perfil', o visitando una de nuestras sucursales con tu cédula."
+  },
+  {
+    "question": "¿Puedo abrir una cuenta desde el extranjero?",
+    "answer": "Sí, ofrecemos apertura de cuenta digital para clientes internacionales, sujeto a validación de documentos."
+  },
+  {
+    "question": "¿Cómo pagar mi tarjeta de crédito?",
+    "answer": "Puedes pagar desde la app, banca en línea, en cajeros automáticos o en nuestras sucursales."
+  },
+  {
+    "question": "¿Qué es el código CVV?",
+    "answer": "El CVV es un código de seguridad de 3 dígitos ubicado en la parte posterior de tu tarjeta, usado para compras online."
+  },
+  {
+    "question": "¿Aceptan pagos por SINPE Móvil?",
+    "answer": "Sí, aceptamos pagos por SINPE Móvil. Solo ingresa nuestro número oficial y sigue las instrucciones."
+  },
+  {
+    "question": "¿Cómo denunciar un fraude?",
+    "answer": "Si sospechas de fraude, comunícate de inmediato al 800-123-456 o usa la opción 'Reportar fraude' en la app."
+  },
+  {
+    "question": "¿Cuál es el número de servicio al cliente?",
+    "answer": "Puedes llamarnos al 800-FINANZAS (800-346-2692) disponible 24/7."
+  },
+  {
+    "question": "¿Cómo puedo cerrar mi cuenta?",
+    "answer": "Para cerrar tu cuenta, visita una sucursal con tu documento de identidad y solicita el trámite."
+  },
+  {
+    "question": "¿Qué hago si mi tarjeta no funciona?",
+    "answer": "Primero verifica que tenga saldo y esté activa. Si el problema persiste, llama al 800-123-456."
+  },
+  {
+    "question": "¿Cómo activar una tarjeta nueva?",
+    "answer": "Activa tu tarjeta desde la app, sección 'Tarjetas', o llamando al 800-123-456."
+  },
+  {
+    "question": "¿Cómo consultar mis movimientos?",
+    "answer": "Desde la app, sección 'Movimientos', puedes ver tus transacciones en tiempo real."
+  },
+  {
+    "question": "¿Ofrecen seguros?",
+    "answer": "Sí, contamos con seguros de vida, salud y autos. Puedes contratarlos desde la app o en nuestras oficinas."
+  },
+  {
+    "question": "¿Cómo puedo mejorar mi historial crediticio?",
+    "answer": "Paga tus créditos a tiempo, evita atrasos y mantén un nivel de endeudamiento saludable."
+  },
+  {
+    "question": "¿Qué hago si mi transacción fue rechazada?",
+    "answer": "Revisa tu saldo disponible y que los datos ingresados sean correctos. Si el problema continúa, contáctanos."
+  },
+  {
+    "question": "¿Cuál es el monto mínimo para abrir una cuenta?",
+    "answer": "El monto mínimo es de 50 USD para cuentas de ahorro y 100 USD para cuentas corrientes."
+  },
+  {
+    "question": "¿Qué funcionalidades puedes mostrarme?",
+    "answer": "Puedo guiarte paso a paso para consultar saldo, movimientos, pagar tarjetas, solicitar préstamos, invertir y mucho más. ¿Qué deseas hacer primero?"
+  },
+  {
+    "question": "Quiero ver tus funcionalidades",
+    "answer": "Estas son algunas de las cosas que puedo hacer: consultar saldo, movimientos, abrir cuentas, solicitar préstamos, invertir, pagar tarjetas y más. ¿Sobre cuál quieres más información?"
+  },
+  {
+    "question": "¿Qué puedo preguntarte?",
+    "answer": "Puedes preguntarme sobre cualquier producto financiero, cómo usar la app, cómo pagar tus tarjetas, consultar tus movimientos, abrir cuentas o invertir. Si no sé algo, te guiaré a un agente humano."
+  }
+]
